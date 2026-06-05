@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-hanken: "Hanken Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-primary: #156d44; /* Moss evergreen with rich natural life */
+  --color-primary-hover: #0e4e2f; /* Deep oak bark shadow */
+  --color-primary-container: #d2ebb3; /* Bright leaf shoot green */
+  --color-primary-light: #f3f7f0; /* Gentle forest mist white */
+  --color-secondary: #bc6c25; /* Organic terracotta clay / branch wood */
+  --color-secondary-container: #fefae0; /* Warm sunflowers yellow */
+  --color-tertiary: #606c38; /* Sage canopy olivaceous shade */
+  --color-tertiary-container: #e9edc9; /* Tender grass sprout pale yellow-green */
+  --color-well-bg: #fdf6ec; /* Hand-made ivory/sand paper */
+  --color-gold: #e9c46a; /* Luminous morning sun gold */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf7f2; /* Sunlit linen warm sand */
+  background-image: linear-gradient(135deg, rgba(254, 250, 224, 0.45) 0%, rgba(218, 230, 214, 0.3) 100%);
+  background-attachment: fixed;
+  color: #1c231f; /* Stone path river gray */
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(49, 88, 114, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(49, 88, 114, 0.4);
+}
+
+/* Glass card styling */
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 1rem;
+}
+
+.sidebar-gradient {
+  background: linear-gradient(180deg, #242d35 0%, #171d22 100%);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom material symbols setup */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  display: inline-block;
+}
+
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.bold {
+  font-variation-settings: 'FILL' 0, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.fill-bold {
+  font-variation-settings: 'FILL' 1, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Focused UI scale animations for the selected navigation icon path */
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1):hover {
+  transform: scale(1.05) !important;
+}
+
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > path:nth-of-type(1) {
+  background-color: #000000 !important;
+  border-color: #00efff !important;
+  color: #00ffff !important;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > path:nth-of-type(1):hover {
+  transform: scale(1.05) !important;
+}
+
+
+

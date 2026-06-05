@@ -1,0 +1,6 @@
+{
+  "name": "EduCareTech",
+  "description": "Plataforma de bienestar y orientación estudiantil digital para acompañamiento académico y emocional integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
